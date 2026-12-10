@@ -2,6 +2,11 @@
 
 # Twitch Social Bot
 
+[![CI](https://github.com/RAgredaIpar/twitch-social-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/RAgredaIpar/twitch-social-bot/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/RAgredaIpar/twitch-social-bot?color=blue)](https://github.com/RAgredaIpar/twitch-social-bot/releases/latest)
+[![Go Version](https://img.shields.io/badge/go-1.26%2B-00ADD8.svg)](https://go.dev)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Conversational chat agent with persistent social memory, dynamic viewer affinity, human-like chat pacing, and hot-swappable YAML personas designed for live Twitch interactive streams.
 
 Engineered in **pure Go** (100% standard library, zero external dependencies, zero CGO), supporting **DeepSeek, Claude (Anthropic), ChatGPT (OpenAI), Google Gemini, Groq, Grok (xAI), and Custom/Private APIs**, and connected directly to Twitch EventSub via WebSocket.
@@ -103,7 +108,7 @@ Restricted to Broadcaster and Channel Moderators. These commands bypass conversa
 3. Follow the interactive onboarding tutorial using your arrow keys (`↑`/`↓` + `Enter`).
 
 ### Option B: From Source (Developers)
-- **Prerequisites**: **Go 1.22+** and an API key from your chosen AI provider (plus an optional Twitch Client ID from [dev.twitch.tv/console](https://dev.twitch.tv/console)).
+- **Prerequisites**: **Go 1.26+** and an API key from your chosen AI provider (plus an optional Twitch Client ID from [dev.twitch.tv/console](https://dev.twitch.tv/console)).
 ```bash
 git clone https://github.com/RAgredaIpar/twitch-social-bot.git
 cd twitch-social-bot
