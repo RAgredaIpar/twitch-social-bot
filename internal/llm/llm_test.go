@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/llm"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/llm"
 )
 
 func TestCircuitBreaker_StateTransitions(t *testing.T) {

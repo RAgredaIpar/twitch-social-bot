@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
 )
 
 // WriteYAML serializes a PersonaSpec to disk in clean modular YAML compatible with ParseYAML.

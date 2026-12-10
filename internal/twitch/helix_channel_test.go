@@ -6,7 +6,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/twitch"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/twitch"
 )
 
 func TestHelixClient_GetChannelInfo(t *testing.T) {

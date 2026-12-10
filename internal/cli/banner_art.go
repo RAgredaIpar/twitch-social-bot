@@ -1,6 +1,6 @@
 package cli
 
-import "github.com/twitch-social-bot/internal/domain"
+import "github.com/RAgredaIpar/twitch-social-bot/internal/domain"
 
 const dinoArtWidth = avatarWidth
 

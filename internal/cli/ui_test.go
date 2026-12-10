@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/cli"
-	"github.com/twitch-social-bot/internal/config"
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/cli"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/config"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
 )
 
 func TestRenderCard_ContainsTitleWithoutV2AndShowsStatus(t *testing.T) {

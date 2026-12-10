@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/cli"
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/persona"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/cli"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/persona"
 )
 
 func TestImageFileToANSI_Generates12Rows(t *testing.T) {

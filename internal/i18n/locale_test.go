@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
 )
 
 func TestManager_BuiltinDefaultsAndSwitch(t *testing.T) {

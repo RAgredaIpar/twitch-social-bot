@@ -11,12 +11,12 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/i18n"
-	"github.com/twitch-social-bot/internal/ratelimit"
-	"github.com/twitch-social-bot/internal/room"
-	"github.com/twitch-social-bot/internal/safety"
-	"github.com/twitch-social-bot/internal/social"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/ratelimit"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/room"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/safety"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/social"
 )
 
 // Status represents a snapshot of the orchestrator state.

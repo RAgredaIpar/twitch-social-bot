@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/config"
-	"github.com/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/config"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
 )
 
 func TestFakeClock(t *testing.T) {

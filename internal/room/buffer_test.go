@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/room"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/room"
 )
 
 func TestBuffer_Defaults(t *testing.T) {

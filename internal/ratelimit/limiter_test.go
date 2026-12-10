@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/ratelimit"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/ratelimit"
 )
 
 func TestCooldownLimiter_Allow_GlobalCooldown(t *testing.T) {

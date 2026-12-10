@@ -15,7 +15,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
 )
 
 // ErrNoCardMetadata indicates a PNG image contains no embedded ccv3 or chara metadata chunk.

@@ -12,7 +12,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
 )
 
 var _ domain.PersonaProvider = (*Manager)(nil)

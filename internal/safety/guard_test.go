@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/safety"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/safety"
 )
 
 func TestNewGuard_Defaults(t *testing.T) {

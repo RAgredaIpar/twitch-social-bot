@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/store"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/store"
 )
 
 // Ensure HybridStore implements domain.Store at compile time.

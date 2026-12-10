@@ -10,9 +10,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/engine"
-	"github.com/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/engine"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
 )
 
 const liveBoxInner = 74

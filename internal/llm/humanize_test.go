@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/i18n"
-	"github.com/twitch-social-bot/internal/llm"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/llm"
 )
 
 func TestHumanizePrompts_MinimalMoodRoleAndStreamContext(t *testing.T) {

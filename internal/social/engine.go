@@ -3,7 +3,7 @@ package social
 import (
 	"strings"
 
-	"github.com/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
 )
 
 const (

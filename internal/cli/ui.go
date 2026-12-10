@@ -13,11 +13,11 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/twitch-social-bot/internal/config"
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/i18n"
-	"github.com/twitch-social-bot/internal/llm"
-	"github.com/twitch-social-bot/internal/persona"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/config"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/llm"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/persona"
 )
 
 const (

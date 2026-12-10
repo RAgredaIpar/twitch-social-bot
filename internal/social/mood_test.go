@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/social"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/social"
 )
 
 type fakeClock struct {

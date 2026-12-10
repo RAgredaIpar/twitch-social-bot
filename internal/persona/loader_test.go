@@ -8,8 +8,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/persona"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/persona"
 )
 
 func intPtr(v int) *int {

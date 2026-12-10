@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/social"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/social"
 )
 
 func TestSelectRelevantFacts_SemanticAndRecent(t *testing.T) {

@@ -19,8 +19,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/twitch"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/twitch"
 )
 
 // ---------------------------------------------------------------------------

@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/engine"
-	"github.com/twitch-social-bot/internal/server"
-	"github.com/twitch-social-bot/internal/store"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/engine"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/server"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/store"
 )
 
 func newTestOrchestrator(t *testing.T) *engine.Orchestrator {

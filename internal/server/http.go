@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/twitch-social-bot/internal/engine"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/engine"
 )
 
 // Server wraps an HTTP server exposing diagnostic endpoints.

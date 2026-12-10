@@ -7,10 +7,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/cli"
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/engine"
-	"github.com/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/cli"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/engine"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
 )
 
 type staticPersonaProvider struct {

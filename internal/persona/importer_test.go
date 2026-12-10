@@ -15,7 +15,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/twitch-social-bot/internal/persona"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/persona"
 )
 
 func buildMinimalPNGWithTextChunks(t *testing.T, textChunks map[string]string) []byte {

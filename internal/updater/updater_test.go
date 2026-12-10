@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/twitch-social-bot/internal/updater"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/updater"
 )
 
 func TestCheck_ReleaseUpdateDetected(t *testing.T) {

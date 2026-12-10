@@ -13,9 +13,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
-	"github.com/twitch-social-bot/internal/i18n"
-	"github.com/twitch-social-bot/internal/social"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/i18n"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/social"
 )
 
 // Ensure Client implements domain.LLMClient.

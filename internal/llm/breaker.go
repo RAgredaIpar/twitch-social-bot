@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/twitch-social-bot/internal/domain"
+	"github.com/RAgredaIpar/twitch-social-bot/internal/domain"
 )
 
 const (
